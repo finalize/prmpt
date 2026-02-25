@@ -1,5 +1,7 @@
 # prmpt
 
+[![npm](https://img.shields.io/npm/v/@finalise/prmpt)](https://www.npmjs.com/package/@finalise/prmpt)
+
 > Type-safe prompt template engine for LLMs — powered by TypeScript and Zod.
 
 Define your prompts like you define your schemas. Get autocomplete, compile-time validation, and clean separation between prompts and code.
